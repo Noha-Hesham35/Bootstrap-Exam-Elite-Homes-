@@ -1,0 +1,559 @@
+/*sm*/
+@media (min-width:640px) {
+    .home {
+        height: 185vh;
+    }
+
+    .home .title p {
+        width: 100% !important;
+    }
+
+    .properties .the-inner {
+        width: 85%;
+        margin: auto;
+    }
+
+    .properties .the-inner .aft-edit {
+        width: 30%;
+    }
+
+    .Services .the-inner .aft-edit {
+        width: 23%;
+    }
+
+    .testimonials .the-inner .aft-edit {
+        width: 28%;
+    }
+
+    .faq .the-inner .aft-edit {
+        width: 22%;
+    }
+
+    .contact .the-inner .aft-edit {
+        width: 24%;
+    }
+
+    .properties .cotact figcaption .last figure {
+        width: 11%;
+        height: 11%;
+    }
+
+    .properties .cotact figcaption .last button {
+        width: 24%;
+    }
+
+    .Services .the-inner {
+        width: 93%;
+        margin: auto;
+    }
+
+    .testimonials .the-inner .contact-2 figure {
+        width: 17%;
+        height: 17%;
+    }
+
+    .contact .the-inner {
+        width: 80%;
+        margin: auto;
+    }
+
+    .contact .content-2 .my-right form .last-in input {
+        width: 22px;
+        height: 22px;
+    }
+
+}
+
+/*md*/
+@media (min-width:768px) {
+    .home {
+        height: 183vh;
+    }
+
+    .home .the-inner {
+        width: 77%;
+    }
+
+    .properties .the-inner {
+        width: 77%;
+        margin: auto;
+    }
+
+    .properties .the-inner .aft-edit {
+        width: 26%;
+    }
+
+    .Services .the-inner .aft-edit {
+        width: 16%;
+    }
+
+    .testimonials .the-inner .aft-edit {
+        width: 22%;
+    }
+
+    .faq .the-inner .aft-edit {
+        width: 15%;
+    }
+
+    .contact .the-inner .aft-edit {
+        width: 15%;
+    }
+
+    .the-inner .title h2 {
+        font-size: 36px;
+    }
+
+    .the-inner .title p {
+        width: 93%;
+        margin: auto;
+    }
+
+    .properties .cotact figcaption .last figure {
+        width: 9%;
+        height: 9%;
+    }
+
+    .properties .cotact figcaption .last button {
+        width: 18%;
+    }
+
+    .Services .the-inner {
+        width: 90%;
+        margin: auto;
+    }
+
+    .testimonials .the-inner .title h2 {
+        font-size: 36px;
+    }
+
+    .testimonials .the-inner .contact-2 figure {
+        width: 11%;
+        height: 11%;
+    }
+
+    .testimonials .the-inner .contact-2 .carousel-control-prev {
+        left: 30px;
+    }
+
+    .testimonials .the-inner .contact-2 .carousel-control-next {
+        right: 30px;
+    }
+
+    .testimonials .the-inner {
+        width: 85%;
+        margin: auto;
+    }
+
+    .contact .the-inner {
+        width: 85%;
+        margin: auto;
+    }
+
+    .contact .content-2 .my-right form .last-in input {
+        width: 20px;
+        height: 20px;
+    }
+
+    .faq .accordion {
+        width: 75%;
+        margin: auto;
+    }
+}
+
+/*lg*/
+@media (min-width:1024px) {
+    .home .title h1 {
+        font-size: 60px;
+    }
+
+    .home .title p {
+        width: 95% !important;
+    }
+
+    .home {
+        height: 125vh;
+    }
+
+    .home .the-inner {
+        width: 70%;
+    }
+
+    .properties .the-inner {
+        width: 90%;
+        margin: auto;
+    }
+
+    .properties .the-inner .aft-edit {
+        width: 18%;
+    }
+
+    .Services .the-inner .aft-edit {
+        width: 13%;
+    }
+
+    .testimonials .the-inner .aft-edit {
+        width: 14%;
+    }
+
+    .faq .the-inner .aft-edit {
+        width: 13%;
+    }
+
+
+    .the-inner .title h2 {
+        font-size: 48px;
+    }
+
+    .the-inner .title p {
+        width: 75%;
+        margin: auto;
+    }
+
+    .properties .cotact .the-3-card {
+        padding-bottom: 23px;
+    }
+
+    .properties .cotact .the-2-card {
+        padding-bottom: 23px;
+    }
+
+    .properties .cotact figcaption .last figure {
+        width: 18%;
+        height: 18%;
+    }
+
+    .properties .cotact figcaption .last button {
+        width: 45%;
+    }
+
+    .Services .the-inner {
+        width: 89%;
+        margin: auto;
+    }
+
+    .testimonials .the-inner .title h2 {
+        font-size: 48px;
+    }
+
+    .testimonials .the-inner .contact-2 figure {
+        width: 8%;
+        height: 8%;
+    }
+
+    .testimonials .the-inner .contact-2 .carousel-control-prev {
+        left: 80px;
+    }
+
+    .testimonials .the-inner .contact-2 .carousel-control-next {
+        right: 80px;
+    }
+
+    .testimonials .the-inner {
+        width: 100%;
+    }
+
+    .faq .title {
+        width: 75%;
+        margin: auto;
+    }
+
+    .contact .the-inner {
+        width: 95%;
+        margin: auto;
+    }
+
+    .contact .roun-1 {
+        display: block;
+    }
+
+    .contact .roun-2 {
+        display: block;
+    }
+
+    .contact .circle-1 {
+        display: block;
+    }
+
+    .contact .circle-2 {
+        display: block;
+    }
+
+    .nav-item .dropdown .dropdown-menu {
+        overflow: hidden;
+    }
+
+    .dropdown-menu .inner-1 {
+        background-color: white;
+    }
+
+    .dropdown-menu {
+        width: 1200px;
+        height: 100vh;
+        overflow: hidden;
+        left: 50% !important;
+        transform: translateX(-50%);
+        top: 100%;
+        margin-top: 15px;
+        padding: 10px;
+    }
+
+    .dropdown-menu .first-l figure {
+        height: 60px;
+    }
+
+    .dropdown-menu .first-l figcaption h4,
+    p {
+        font-size: 14px !important;
+    }
+
+    .dropdown-menu h3 {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .dropdown-menu .speci .my-img {
+        height: 13vh;
+    }
+
+    .dropdown-menu .speci .my-img-2 {
+        height: 13vh;
+    }
+
+    .dropdown-menu .speci .my-img-3 {
+        height: 13vh;
+    }
+
+    .dropdown-menu .pa-top {
+        font-size: 18px !important;
+    }
+
+    .dropdown-menu .pa-bot {
+        font-size: 14px;
+    }
+
+
+    .dropdown-menu .special-divv .span-edit {
+        font-size: 16px;
+    }
+
+    .dropdown-menu .not-same .hid-in {
+        display: block;
+    }
+
+    .dropdown-menu .not-same .hid-in .p-first {
+        color: #7f22fe;
+        font-size: 14px;
+    }
+
+    .dropdown-menu .not-same .hid-in .p-second {
+        color: #00a63e;
+        font-size: 14px;
+    }
+
+    .dropdown-menu .not-same .sharee {
+        font-size: 18px;
+    }
+
+    .dropdown-menu .sharee {
+        width: 40px;
+        height: 40px;
+    }
+
+    .dropdown-menu .let-small {
+        font-size: 18px;
+    }
+
+    .dropdown-menu .last-ed {
+        font-size: 16px;
+    }
+
+    .dropdown-menu .sec-4 .first-l {
+        background-color: white;
+        padding: 20px;
+        border-radius: 13px;
+    }
+
+
+    .dropdown-menu .one-d:hover .hov-1 {
+        color: #7f22fe;
+        cursor: pointer;
+    }
+
+    .dropdown-menu .two-d:hover .hov-2 {
+        color: #00a63e;
+        cursor: pointer;
+    }
+
+    .dropdown-menu .three-d:hover .hov-3 {
+        color: #9810fa;
+        cursor: pointer;
+    }
+
+    .dropdown-menu .first-l:hover .move {
+        transform: translateX(3px);
+    }
+
+    .dropdown-menu .first-l .move {
+        transition: all 0.3s ease;
+    }
+
+    .dropdown-menu .circ-1 {
+        background-color: #F6F4FF;
+        width: 95px;
+        height: 95px;
+        border-radius: 50%;
+        top: -36px;
+        right: -36px;
+    }
+
+    .par-circ-1,
+    .par-circ-2,
+    .par-circ-3 {
+        overflow: hidden;
+    }
+
+    .dropdown-menu .circ-2 {
+        background-color: #EDFDF3;
+        width: 95px;
+        height: 95px;
+        border-radius: 50%;
+        top: -40px;
+        right: -40px;
+    }
+
+    .dropdown-menu .circ-3 {
+        background-color: #F9F3FF;
+        width: 95px;
+        height: 95px;
+        border-radius: 50%;
+        top: -38px;
+        right: -38px;
+    }
+
+
+.navbar .nav-link.active {
+    color: #854EF2;
+    font-weight: 700;
+}
+
+.navbar .nav-link::before {
+    content: "";
+    width: 45px;
+    height: 3px;
+    bottom: 0px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #854EF2;
+    position: absolute;
+    transition: all 0.3s ease;
+}
+
+.navbar .nav-link:hover::before {
+    width: 100%;
+}
+
+.navbar .nav-link.active::before {
+    width: 100%;
+}
+.navbar .nav-link {
+    position: relative;
+}
+
+.navbar .nav-link {
+  margin-bottom: 0px;
+}
+
+}
+
+/*xl*/
+@media (min-width:1280px) {
+
+
+
+    .home .title p {
+        width: 75% !important;
+    }
+
+    .home .the-inner {
+        width: 70%;
+    }
+
+    .properties .the-inner {
+        width: 91%;
+        margin: auto;
+    }
+
+    .properties .the-inner .aft-edit {
+        width: 15%;
+    }
+
+    .Services .the-inner .aft-edit {
+        width: 12%;
+    }
+
+    .testimonials .the-inner .aft-edit {
+        width: 12%;
+    }
+
+    .faq .the-inner .aft-edit {
+        width: 11%;
+    }
+
+    .contact .the-inner .aft-edit {
+        width: 11%;
+    }
+
+    .the-inner .title p {
+        width: 50%;
+        margin: auto;
+    }
+
+    .properties .cotact .the-1-card {
+        padding-bottom: 23px;
+    }
+
+    .properties .cotact figcaption .last figure {
+        width: 16%;
+        height: 16%;
+    }
+
+    .properties .cotact figcaption .last button {
+        width: 40%;
+    }
+
+    .Services .the-inner {
+        width: 87%;
+        margin: auto;
+    }
+
+    .testimonials .the-inner .contact-2 figure {
+        width: 8%;
+        height: 8%;
+    }
+
+    .testimonials .the-inner .contact-2 .carousel-control-prev {
+        left: 120px;
+    }
+
+    .testimonials .the-inner .contact-2 .carousel-control-next {
+        right: 120px;
+    }
+
+    .contact .the-inner {
+        width: 90%;
+        margin: auto;
+    }
+
+    .faq .accordion {
+        width: 65%;
+        margin: auto;
+    }
+
+    .faq .title {
+        width: 95%;
+        margin: auto;
+    }
+
+
+}
